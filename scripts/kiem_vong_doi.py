@@ -163,6 +163,15 @@ def main():
         b.w("mục 5: tiếp tục không điều kiện trong khi tháng 6 đang dùng một ngưỡng chưa ai duyệt?")
     if trong(dong_gach(d5, "Ba việc phải làm, mỗi việc có người chịu và hạn")):
         b.x("mục 5: chưa ghi ba việc phải làm")
+    # 6. Ca thật
+    d6 = muc(s, "6. Đối chiếu ca thật") or ""
+    for nhan in ("Knight Capital: loại sự cố theo mã của lab, và tháng DriverFast giống nhất",
+                 "Knight Capital: số email cảnh báo gửi trước giờ mở cửa, và vì sao không ai dừng hệ thống",
+                 "Apple Card: số hồ sơ NYDFS phân tích, và kết luận (VI_PHAM hoặc KHONG_VI_PHAM)",
+                 "SR 11-7: ba thành phần của thẩm định mô hình",
+                 "SR 11-7: chỉ số nào trong `nguong.csv` đóng vai phân tích kết quả, và giới hạn của nó khi nhãn về muộn"):
+        if trong(dong_gach(d6, nhan)):
+            b.x(f"mục 6: chưa điền “{nhan}” (đọc ngay-11/ca-that.md)")
     return b.ket("Lab 11")
 
 

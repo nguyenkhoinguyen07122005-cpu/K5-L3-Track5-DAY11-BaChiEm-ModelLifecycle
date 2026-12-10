@@ -17,11 +17,12 @@ Một bài, một thang 100: Phần A (vòng đời cốt lõi, làm trên lớp
 | Cổng và bằng chứng (chu trình 1) | 6 | Ít nhất 4/5 cổng có bằng chứng và người ký hợp lý; kiểm định do Nhóm Kiểm định ký, triển khai do Ủy ban duyệt; nhóm phát triển không tự ký |
 | Tái hiện quyết định (chu trình 2) | 6 | Ít nhất 7/8 đúng; nhận ra mô hình hôm nay và hồ sơ hiện tại không dùng được |
 | Ngưỡng (chu trình 3 và bước 2) | 6 | Bốn chỉ số có ngưỡng đúng chiều, người được dừng có quyền với mô hình, hành động cụ thể |
-| Sổ đăng ký mô hình | 6 | 2.0 ở VAN_HANH qua đúng các cổng; lịch sử có lần bị từ chối; mã băm trong báo cáo khớp sổ |
-| Nhật ký giám sát sáu tháng | 15 | Mức sáu tháng khớp ngưỡng của nhóm; loại hợp lý ở ít nhất 5 tháng; tháng chạm ngưỡng dừng có hành động dừng và người có quyền; tháng 4 nối được với nhật ký thay đổi; ngưỡng bắt được tháng 4 và tháng 6 |
+| Sổ đăng ký mô hình | 3 | 2.0 ở VAN_HANH qua đúng các cổng; lịch sử có lần bị từ chối; mã băm trong báo cáo khớp sổ |
+| Nhật ký giám sát sáu tháng | 12 | Mức sáu tháng khớp ngưỡng của nhóm; loại hợp lý ở ít nhất 5 tháng; tháng chạm ngưỡng dừng có hành động dừng và người có quyền; tháng 4 nối được với nhật ký thay đổi; ngưỡng bắt được tháng 4 và tháng 6 |
 | Điều tra tháng 6 | 9 | Tìm ra ngưỡng 0.58 không được duyệt, số hồ sơ bị ảnh hưởng, ai lẽ ra phải duyệt; xếp đúng loại và khôi phục hay tạm dừng |
 | Giám sát của con người | 6 | Người trong vòng, có lý do; người đảo, người dừng, thời hạn bằng số; tỷ lệ đảo khớp `ket-qua/`; tiêu chí huấn luyện lại và ngừng dùng |
-| Đề xuất và ghi chép | 6 | Đề xuất không phải “tiếp tục” không điều kiện; ba việc có người và hạn; ba câu trong `lab-11.md` dùng số |
+| Đề xuất và ghi chép | 3 | Đề xuất không phải “tiếp tục” không điều kiện; ba việc có người và hạn; ba câu trong `lab-11.md` dùng số |
+| Đối chiếu ca thật | 9 | Mục 6 của báo cáo, đọc [`ngay-11/ca-that.md`](ngay-11/ca-that.md): Knight Capital xếp đúng loại và nối đúng tháng, số email cảnh báo lấy từ lệnh SEC; số hồ sơ và kết luận NYDFS về Apple Card; ba thành phần thẩm định của SR 11-7, chỉ số đóng vai phân tích kết quả và giới hạn khi nhãn về muộn. Đủ 7/8 ý: 9; đủ 4/8: 5 |
 
 ### Phần B · Kiểm định giả thuyết (40)
 
