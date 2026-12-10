@@ -56,6 +56,23 @@ Dùng số công bố của Wong và cộng sự 2021 (đơn vị: lượt nhậ
 
 Thêm một ca về nhãn đại diện: thuật toán quản lý sức khoẻ dân số dùng **chi phí** làm nhãn cho **nhu cầu**; sửa nhãn làm tỷ lệ bệnh nhân da đen được hỗ trợ thêm tăng từ 17,7% lên 46,5% ([Obermeyer và cộng sự, Science 2019](https://doi.org/10.1126/science.aax2342)). Giám sát drift không bắt được lỗi này vì mô hình ổn định — chỉ là ổn định trên nhãn sai.
 
+## Bài thực hành số thật (không chấm điểm, ~20 phút): Epic và COVID-19
+
+File `du-lieu/epic-covid-canh-bao.csv` là bảng theo tuần của Wong và cộng sự (JAMA Netw Open 2021, giấy phép CC-BY). Dữ liệu lấy từ 24 bệnh viện thuộc 4 hệ thống y tế, ngưỡng điểm 6, mỗi bệnh nhân tối đa một cảnh báo mỗi ngày. Cột `ngay_so_voi_ca_covid_dau` = 0 là tuần có ca COVID đầu tiên tại hệ thống.
+
+1. So sánh tỷ lệ cảnh báo tuần −21 với tuần +21 bằng KTC 95% cho hiệu hai tỷ lệ. Khoảng đó có chứa 0 không?
+2. Lấy 6 tuần đầu làm mức nền rồi chạy CUSUM một phía trên điểm z của tỷ lệ cảnh báo, với k = 0,5 và h = 5. Báo động xảy ra ở tuần nào? Bài báo nói Michigan tạm dừng cảnh báo vào tháng 4/2020; nối kết quả của bạn với chi tiết đó.
+3. Đơn vị đếm là bệnh-nhân-ngày, và cùng một người nằm viện nhiều ngày. Giả định độc lập bị vi phạm theo hướng nào: p-value thật lớn hơn hay nhỏ hơn con số bạn tính?
+4. Số bệnh nhân giảm 35% nhưng số cảnh báo mỗi ngày tăng 43%. Đây là trôi dữ liệu đầu vào hay trôi khái niệm? Có thể kết luận mô hình "hỏng" mà không cần nhãn sepsis không?
+
+## Suy luận ngược (không chấm điểm, ~10 phút): khi quy tắc 4/5 không còn trong luật
+
+Ngày 8/12/2026, EEOC bỏ phiếu 2–1 thông qua quy tắc cuối cùng hủy phần diễn giải của Uniform Guidelines (29 CFR 1607). Trong phần bị hủy có quy tắc 4/5. Phần lưu hồ sơ vẫn được giữ. Quy tắc có hiệu lực 30 ngày sau khi đăng Federal Register, và đến lúc soạn bài này nó chưa được đăng. EEOC không ra dự thảo lấy ý kiến, nên văn bản cuối chưa công khai. Hãy lập luận chỉ từ những gì đã biết:
+
+1. Điều §1607.4(D) cũ đã nói rằng chênh lệch nhỏ, không có ý nghĩa thống kê, có thể không coi là tác động bất lợi. Vậy quy tắc 4/5 vốn là phép sàng lọc hay phép kiểm định? Dùng kết quả bài 4 (KTC của DI) để trả lời.
+2. Title VII vẫn còn, và án lệ disparate impact cũng vậy. Nếu nhóm bỏ báo cáo DI vì "luật không còn yêu cầu", rủi ro nào vẫn còn nguyên? Kể cả NYC Local Law 144 và EU AI Act.
+3. Viết một câu cho Ủy ban: ngưỡng DI của nhóm sẽ dựa vào gì khi không còn con số 0,80 trong văn bản liên bang?
+
 ## Nguồn
 
 - Yurdakul, Naranjo, [Statistical properties of the population stability index](https://files.wmich.edu/s3fs-public/attachments/u730/2022/PSIfinal.pdf), *Journal of Risk Model Validation* 14(4), 89–100, 2020 (doi:10.21314/JRMV.2020.227): ngưỡng PSI cố định không gắn với sai lầm loại I/II; đề xuất ngưỡng theo phân vị chi bình phương.
@@ -63,3 +80,7 @@ Thêm một ca về nhãn đại diện: thuật toán quản lý sức khoẻ d
 - Page, [*Continuous Inspection Schemes*](https://doi.org/10.1093/biomet/41.1-2.100), Biometrika 41(1/2), 100–115, 1954; Montgomery, *Introduction to Statistical Quality Control* (Wiley), thiết kế CUSUM k = 0,5, h = 5, ARL0 ≈ 465.
 - Rabanser, Günnemann, Lipton, [Failing Loudly: An Empirical Study of Methods for Detecting Dataset Shift](https://arxiv.org/abs/1810.11953) (NeurIPS 2019): phát hiện trôi bằng kiểm định hai mẫu, gộp nhiều phép kiểm theo từng chiều bằng hiệu chỉnh Bonferroni.
 - Gelman, Loken, [*The garden of forking paths*](https://stat.columbia.edu/~gelman/research/unpublished/p_hacking.pdf) (2013) và Kerr, [*HARKing: Hypothesizing After the Results are Known*](https://doi.org/10.1207/s15327957pspr0203_4), Personality and Social Psychology Review 2(3), 196–217, 1998: vì sao phải đăng ký trước.
+- Wong A et al. Quantification of Sepsis Model Alerts in 24 US Hospitals Before and During the COVID-19 Pandemic. JAMA Netw Open. 2021;4(11):e2135286 (CC-BY): https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2786271
+- SHRM, EEOC Rescinds Longstanding Employee Selection Guidelines (12/2026): https://www.shrm.org/topics-tools/employment-law-compliance/eeoc-rescinds-longstanding-employee-selection-guidelines
+- Littler, EEOC Rescinds EEO Reporting Requirements (9/12/2026): https://www.littler.com/news-analysis/asap/eeoc-rescinds-eeo-reporting-requirements
+- DirectEmployers, EEOC Sends UGESP Rescission to OIRA (23/10/2026): https://directemployers.org/2026/10/23/eeoc-ugesp-rescission-final-rule-oira/
