@@ -1,0 +1,16 @@
+ma,ten,hoc_o,ai_lam
+EV-HS,Phiếu tiếp nhận đã điền đủ,Ngày 9,Chủ hệ thống
+EV-TDG,Tự đánh giá rủi ro của chủ hệ thống,Ngày 9,Chủ hệ thống
+EV-DPIA,Đánh giá tác động xử lý dữ liệu cá nhân (DPIA),Ngày 6,"Chủ hệ thống, DPO duyệt"
+EV-AIIA,Đánh giá tác động của hệ thống AI tới con người và xã hội,Ngày 9,"Chủ hệ thống, Phòng Rủi ro AI thách thức"
+EV-DS,Datasheet của dữ liệu huấn luyện,Ngày 7,Nhóm phát triển
+EV-KD,Báo cáo kiểm định độc lập,Ngày 9,Nhóm Kiểm định mô hình
+EV-CB,Kiểm định công bằng theo nhóm người,Ngày 10,"Nhóm phát triển, Nhóm Kiểm định xem lại"
+EV-MC,Model card,Ngày 10,Nhóm phát triển
+EV-GS,"Kế hoạch giám sát sau triển khai, có ngưỡng và hành động",Ngày 11,Chủ hệ thống
+EV-CN,"Thiết kế giám sát của con người: ai xem, ai đảo quyết định, ai dừng",Ngày 11,Chủ hệ thống
+EV-PC,Ý kiến Pháp chế về luật áp dụng và nghĩa vụ,Ngày 8,Pháp chế
+EV-NCC,Đánh giá nhà cung cấp AI và điều khoản hợp đồng,Ngày 13,"Chủ hệ thống, Pháp chế"
+EV-MB,"Thông báo minh bạch cho người dùng (là AI, nội dung do AI tạo)",Ngày 8,Chủ hệ thống
+EV-NK,"Sổ đăng ký mô hình và nhật ký quyết định: phiên bản, mã băm, ngưỡng, ai duyệt",Ngày 11,"Nhóm phát triển ghi, Rủi ro AI soát"
+EV-RS,"Báo cáo rà soát sau triển khai: chỉ số giám sát, cảnh báo, quyết định bị đảo, thay đổi",Ngày 11,"Chủ hệ thống, Phòng Rủi ro AI thách thức"

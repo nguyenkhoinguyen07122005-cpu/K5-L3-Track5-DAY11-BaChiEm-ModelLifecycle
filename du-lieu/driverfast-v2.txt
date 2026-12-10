@@ -1,0 +1,5 @@
+# DriverFast v2: bốn đặc trưng được Nhóm Kiểm định đề xuất ở Ngày 10. Không sửa file này.
+diem_bai_test
+so_vi_pham
+nam_kinh_nghiem
+loai_xe

@@ -1,0 +1,10 @@
+ma,chuc_danh,tuyen,quyen_voi_mo_hinh
+NHOM_PT,Nhóm phát triển mô hình,TUYEN_1,Xây và đăng ký mô hình; không duyệt mô hình của mình
+CHU_HT,Chủ hệ thống: Trưởng phòng Tuyển dụng tài xế,TUYEN_1,Chịu trách nhiệm về mô hình; duyệt sang kiểm định; được tạm dừng mô hình
+CHU_DL,Chủ dữ liệu hồ sơ tài xế: Giám đốc Vận hành,TUYEN_1,Duyệt việc dùng dữ liệu để huấn luyện
+VH,Nhân viên tuyển dụng (người trong vòng quyết định),TUYEN_1,Xem đề xuất và ra quyết định cuối; được đảo đề xuất
+DPO,Cán bộ bảo vệ dữ liệu cá nhân,TUYEN_2,Đồng duyệt khi có dữ liệu cá nhân
+KD,Nhóm Kiểm định mô hình,TUYEN_2,Ký báo cáo kiểm định độc lập; không phê duyệt
+RR_AI,Trưởng phòng Rủi ro AI,TUYEN_2,Theo dõi ngưỡng giám sát; được yêu cầu tạm dừng; duyệt thay đổi nhỏ
+UB_AI,Ủy ban Quản trị AI (Chủ tịch: Giám đốc Rủi ro),QUAN_TRI,Duyệt đưa vào vận hành và thay đổi lớn của hệ thống cấp 3; quyết định ngừng dùng
+KT_NB,Kiểm toán nội bộ,TUYEN_3,Soát vết kiểm toán; không tham gia vận hành

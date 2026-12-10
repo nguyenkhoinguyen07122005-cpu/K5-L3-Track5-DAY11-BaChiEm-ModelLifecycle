@@ -1,0 +1,13 @@
+# Ghi chép Lab 11
+
+> Người chạy ghi. Mỗi câu hai đến bốn câu văn, dùng số từ `ket-qua/`.
+
+## Ba câu
+
+- Tháng 3 và tháng 4 đều có PSI cao. Vì sao nhóm xử lý hai tháng khác nhau: …
+- Tháng 6 không có biểu đồ trôi nào giải thích được tỷ lệ duyệt giảm. Điều gì trong vết kiểm toán đã giải thích, và nếu không có sổ đăng ký thì sao: …
+- Một ngưỡng nhóm đặt ở chu trình 3 mà sau Lab nhóm muốn sửa, và vì sao: …
+
+## Nguồn đã kiểm lại
+
+- …
