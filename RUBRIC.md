@@ -35,6 +35,17 @@ Một bài, một thang 100: Phần A (vòng đời cốt lõi, làm trên lớp
 | 4 · Lực kiểm định | 7 | File khớp; tháng có KTC không chứa 0,80, cỡ mẫu nữ; cách giám sát DI hợp lý |
 | 5 · Monitoring theatre | 6 | Mỗi đoạn lỗi bắt đúng +1, bắt nhầm −1 |
 
+## Phần C · Điểm thưởng (tối đa +10, tổng không vượt 100)
+
+Không bắt buộc. Chạy `python3 scripts/nang_cao.py tat-ca`, điền `ngay-11/lab-11-phan-c/tra-loi.md`.
+
+| Mục | Điểm | Đủ điểm khi |
+|---|---:|---|
+| 1 · CBPE | 3 | Đúng tháng ước lượng lệch nhất, đúng hai số ước lượng/thật, gọi đúng giả định bị vi phạm |
+| 2 · Conformal | 3 | Đúng q̂, đúng tháng và độ phủ thấp nhất, chỉ ra nhóm giới bị phủ thấp hơn |
+| 3 · Ký số | 3 | Đúng tháng bị từ chối, số quyết định bị lật, hệ quả khi sửa file chữ ký |
+| 4 · Đề xuất | 1 | Kết hợp ba kỹ thuật, nêu giới hạn của từng kỹ thuật |
+
 Phần A: mỗi tiêu chí chấm đủ, nửa hoặc 0. Ngưỡng khác đáp án vẫn đủ điểm nếu nhật ký nhất quán với ngưỡng đó và ngưỡng bắt được tháng 4 và tháng 6. `python3 -m labkit` chỉ soát hình thức.
 
 ## Capstone (nhóm, tính vào Checkpoint 3)
