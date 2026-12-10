@@ -59,6 +59,19 @@ def psi_null(lap):
     for c in DAC_TRUNG:
         L.append(f"| {TEN[c]} | {phan_vi(null[c], .5):.3f} | {phan_vi(null[c], .95):.3f} | {phan_vi(null[c], .99):.3f} | {max(null[c]):.3f} |")
     L.append(f"| **PSI lớn nhất trong 4 đặc trưng** | {phan_vi(null_max, .5):.3f} | {phan_vi(null_max, .95):.3f} | {phan_vi(null_max, .99):.3f} | {max(null_max):.3f} |")
+    # Kiểm tra chéo bằng xấp xỉ tiệm cận (Yurdakul & Naranjo 2020): PSI ≈ (1/M + 1/N)·χ²(B−1)
+    Mg = len(goc)
+    L += ["", "## Kiểm tra chéo: xấp xỉ χ² (Yurdakul & Naranjo 2020)", "",
+          f"Khi H0 đúng và n lớn: PSI ≈ (1/M + 1/N)·χ²(B−1), M={Mg}, N={n}, B = số khoảng.",
+          "Ngưỡng 99% một đặc trưng dùng α=0.01; ngưỡng cho PSI lớn nhất của 4 đặc trưng dùng α=0.01/4 (Bonferroni).", "",
+          "Bootstrap ở trên giữ cố định tập gốc và chỉ rút lại tháng, nên hệ số đúng là 1/N; (1/M + 1/N) dành cho trường hợp cả hai đều là mẫu.", "",
+          "| Đặc trưng | B | χ² 99%, hệ số 1/N | χ² 99.75%, hệ số 1/N | χ² 99%, hệ số 1/M+1/N | p99 bootstrap |", "|---|---:|---:|---:|---:|---:|"]
+    for c in DAC_TRUNG:
+        B = len({khoang(c, r.get(c, "")) for r in goc})
+        q1, q2 = chi2_nguoc(.01, B - 1), chi2_nguoc(.0025, B - 1)
+        L.append(f"| {TEN[c]} | {B} | {q1 / n:.3f} | {q2 / n:.3f} | {q1 * (1 / Mg + 1 / n):.3f} | {phan_vi(null[c], .99):.3f} |")
+    L += ["", "Hai cách gần nhau thì ngưỡng đáng tin. Lệch nhiều thường do: khoảng gần rỗng, sàn tỉ lệ 0.001 trong psi(),",
+          "hoặc N nhỏ khiến xấp xỉ tiệm cận chưa đúng. Khi lệch, tin bootstrap (không cần giả định tiệm cận)."]
     L += ["", "## Tháng quan sát so với phân phối không", "",
           "p = (số mẫu không có PSI lớn nhất ≥ quan sát + 1) / (số mẫu + 1)", "",
           "| Tháng | PSI lớn nhất | đặc trưng | p bootstrap | ≥ 0.10? | ≥ 0.25? |", "|---|---:|---|---:|---|---|"]
@@ -102,6 +115,17 @@ def q_chi2(x, k):
         if abs(d * c - 1) < 1e-14:
             break
     return math.exp(-z + a * math.log(z) - math.lgamma(a)) * h
+
+
+def chi2_nguoc(alpha, k):
+    """x sao cho P(X ≥ x) = alpha, X ~ χ²(k); chia đôi trên q_chi2."""
+    lo, hi = 0.0, 1.0
+    while q_chi2(hi, k) > alpha:
+        hi *= 2
+    for _ in range(100):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if q_chi2(mid, k) > alpha else (lo, mid)
+    return (lo + hi) / 2
 
 
 def chi2(goc, moi, c):
