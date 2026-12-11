@@ -29,7 +29,7 @@
 
 - Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): Q02406
 - Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): Q04107
-- Báo động không nối được với thay đổi nào trong nhật ký: …
+- Báo động không nối được với thay đổi nào trong nhật ký: Báo động giảm ở T2 (Q01503, bắt đầu Q01494): T1–T2 là giai đoạn nền, nhật ký thay đổi không có dòng nào và ngưỡng, phiên bản không đổi. Các báo động khác đều nối được: T3 với TD-02, T4 với TD-03, T5 với TD-04 và TD-05, T6 với cột `nguong` đổi từ 0.50 sang 0.58 từ Q04001 dù nhật ký thay đổi không ghi lại.
 - Giải thích bằng ARL0: Với k = 0.5, h = 5, khi quá trình ổn định trung bình khoảng 465 quan sát mới có một báo động sai ở mỗi phía; trên 4.800 quyết định, kỳ vọng khoảng 4800 / 465 ≈ 10 báo động sai mỗi phía. Vì vậy một báo động lẻ không phải điều bất ngờ; chỉ báo động nối được với một thay đổi có thật mới là bằng chứng.
 
 ## 4 · Lực kiểm định của DI
