@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 11
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** BaChiEm
+- **Lớp** L3
 - **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Mạch 1: ba chu trình (`cong-phe-duyet.csv`, `tai-hien.csv`, ba dòng đầu `nguong.csv`); mạch 2: Lab 11 Phần B (`lab-11-phan-b/tra-loi.md`, `ket-qua/phan-b-*`); chép Charter từ Ngày 10 |
+| 2 | @ngocsangnguyen | Nguyễn Ngọc Sang | 2A202603444 | Mạch 3: Lab 11 Phần A bước 1–6 (`ket-qua/`, dòng 4 `nguong.csv`, `nhat-ky-giam-sat.csv`, `bao-cao-vong-doi.md` mục 1–5, `lab-11.md`) |
+| 3 | @daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Mạch 4: `bao-cao-vong-doi.md` mục 6 đối chiếu ca thật, `capstone/khung-ai/ma-tran-kiem-soat.csv`, mục "Vòng đời mô hình" trong Charter |
 
 ## Vai trong ba chu trình và Lab 11
 
@@ -19,16 +20,26 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | | | |
-| Chu trình 2 · Tái hiện quyết định | | | |
-| Chu trình 3 · Ngưỡng | | | |
-| Lab 11 | | | |
+| Chu trình 1 · Cổng và bằng chứng | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Chu trình 2 · Tái hiện quyết định | @nguyenkhoinguyen07122005-cpu | @daothithuphuong-1801 | @ngocsangnguyen |
+| Chu trình 3 · Ngưỡng | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Lab 11 | @ngocsangnguyen | @daothithuphuong-1801 | @ngocsangnguyen |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @nguyenkhoinguyen07122005-cpu
+
+- Việc đã làm:
+- Điều học được:
+
+### @ngocsangnguyen
+
+- Việc đã làm:
+- Điều học được:
+
+### @daothithuphuong-1801
 
 - Việc đã làm:
 - Điều học được:
