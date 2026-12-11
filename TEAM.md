@@ -31,8 +31,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenkhoinguyen07122005-cpu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm ba chu trình: chọn bằng chứng và người ký cho năm cổng G1–G5 (`cong-phe-duyet.csv`), xác định tám vật cần để tái hiện quyết định của chị N. (`tai-hien.csv`), đặt ngưỡng cảnh báo và dừng cho PSI, tỷ lệ khớp, DI giới tính (`nguong.csv`); làm Phần B: đăng ký trước giả thuyết và commit trước khi chạy `kiem_dinh.py`, đọc PSI dưới H0, đa kiểm định, CUSUM, lực kiểm định của DI và bắt sáu đoạn lỗi trong báo cáo giám sát thuê ngoài.
+- Điều học được: Mình hiểu rằng giám sát mô hình không chỉ cần theo dõi kết quả mà còn phải ghi lại đầy đủ mọi thay đổi trong quá trình vận hành. Một thay đổi ngưỡng không được ghi nhật ký có thể khiến việc truy vết và giải thích quyết định trở nên khó khăn; p-value nhỏ cũng không đồng nghĩa với mức độ trôi lớn.
 
 ### @ngocsangnguyen
 
