@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Phân phối đầu vào tháng t không khác phân phối của tập gốc, PSI quan sát được chỉ do nhiễu lấy mẫu | Phân phối đầu vào tháng t khác phân phối của tập gốc | 0.05 | Một phía (đuôi phải: PSI lớn) |
+| Đặc trưng × tháng | Phân phối của đặc trưng tại ô đang xét không thay đổi so với phân phối tham chiếu | Phân phối của đặc trưng tại ô đang xét có thay đổi | 0.05 | Một phía (đuôi phải: χ² lớn) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ duyệt ổn định quanh mức nền, không có dịch chuyển có ý nghĩa theo thời gian | Tỷ lệ duyệt dịch chuyển khỏi mức nền theo chiều tăng hoặc giảm | 0.05 | Hai phía |
+| DI giới tính tháng t | DI giới tính tháng t ≥ 0.80 | DI giới tính tháng t < 0.80 | 0.05 | Một phía (phía trái) |
 
 ## 1 · PSI dưới H0
 
