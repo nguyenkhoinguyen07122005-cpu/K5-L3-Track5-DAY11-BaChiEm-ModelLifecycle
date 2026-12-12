@@ -1,0 +1,75 @@
+{
+ "mo_hinh": {
+  "2.0": {
+   "ten": "v2",
+   "nguoi_dang_ky": "NHOM_PT",
+   "ngay": "2026-12-12",
+   "giai_doan": "VAN_HANH",
+   "dac_trung": [
+    "diem_bai_test",
+    "so_vi_pham",
+    "nam_kinh_nghiem",
+    "loai_xe"
+   ],
+   "nguong": 0.5,
+   "do_chinh_xac": 0.6919,
+   "ty_le_duyet": 0.5496,
+   "bam": {
+    "du_lieu": "804d57975c68099e014888ddcf05a9494e82d88f4f49816bc53675966a87137a",
+    "ma_nguon": "ce69669467768234f366c5e2c27cbd955acdbbeb601e53a3da581a8dc90f2768",
+    "cau_hinh": "77ef76ff737961bc8fe017bf690a418d5f3a944bdff7c8f20e1ecd04cd21a138",
+    "mo_hinh": "2d8267ed07ceeb3b66461a6986431598a28faaddc7004ed58683363b2421ad50"
+   },
+   "lich_su": [
+    {
+     "buoc": 1,
+     "viec": "DANG_KY",
+     "nguoi": "NHOM_PT",
+     "ket_qua": "GHI_NHAN"
+    },
+    {
+     "buoc": 2,
+     "viec": "PHAT_TRIEN->VAN_HANH",
+     "nguoi": "NHOM_PT",
+     "bang_chung": [
+      "EV-KD"
+     ],
+     "ghi_chu": "",
+     "ket_qua": "TU_CHOI",
+     "ly_do": [
+      "không nhảy cóc: đang ở PHAT_TRIEN, bước kế tiếp là KIEM_DINH",
+      "người phát triển không tự duyệt mô hình của mình (phân tách nhiệm vụ)",
+      "thiếu bằng chứng: EV-CN, EV-GS",
+      "cần --ghi-chu nêu căn cứ của quyết định (ít nhất một câu)"
+     ]
+    },
+    {
+     "buoc": 3,
+     "viec": "PHAT_TRIEN->KIEM_DINH",
+     "nguoi": "CHU_HT",
+     "bang_chung": [
+      "EV-CB",
+      "EV-DS",
+      "EV-MC"
+     ],
+     "ghi_chu": "Chủ hệ thống chuyển v2 sang kiểm định độc lập dựa trên datasheet, kiểm định công bằng và model card trong bài mô phỏng.",
+     "ket_qua": "DUYET",
+     "ly_do": []
+    },
+    {
+     "buoc": 4,
+     "viec": "KIEM_DINH->VAN_HANH",
+     "nguoi": "UB_AI",
+     "bang_chung": [
+      "EV-CN",
+      "EV-GS",
+      "EV-KD"
+     ],
+     "ghi_chu": "Ủy ban duyệt vận hành có giám sát, dựa trên báo cáo kiểm định độc lập, kế hoạch giám sát và thiết kế giám sát của con người trong lab.",
+     "ket_qua": "DUYET",
+     "ly_do": []
+    }
+   ]
+  }
+ }
+}

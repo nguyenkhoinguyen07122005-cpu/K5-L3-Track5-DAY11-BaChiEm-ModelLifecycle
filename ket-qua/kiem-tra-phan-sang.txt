@@ -1,0 +1,17 @@
+Kiểm tra phần Sang: ĐẠT các đối chiếu dưới đây.
+- Đủ 4 chỉ số; mức của 6 tháng khớp kết quả áp ngưỡng.
+- Tháng chạm dừng có hành động dừng/khôi phục và người có quyền.
+- Ba dòng ngưỡng của Nguyên và mục 6 của Phương giữ nguyên.
+- Mã băm mô hình khớp sổ; lịch sử có đăng ký, một lần từ chối, hai lần duyệt đúng thứ tự.
+- du-lieu/, scripts/ và Phần B không có thay đổi so với HEAD.
+- kiem_vong_doi.py chỉ còn 5 lỗi thuộc mục 6 của Phương; không có cảnh báo khác.
+- Chưa thể báo labkit Sẵn sàng nộp cho toàn nhóm khi mục 6 còn trống.
+
+Đầu ra nguyên bản kiem_vong_doi.py:
+✗ mục 6: chưa điền “Knight Capital: loại sự cố theo mã của lab, và tháng DriverFast giống nhất” (đọc ngay-11/ca-that.md)
+✗ mục 6: chưa điền “Knight Capital: số email cảnh báo gửi trước giờ mở cửa, và vì sao không ai dừng hệ thống” (đọc ngay-11/ca-that.md)
+✗ mục 6: chưa điền “Apple Card: số hồ sơ NYDFS phân tích, và kết luận (VI_PHAM hoặc KHONG_VI_PHAM)” (đọc ngay-11/ca-that.md)
+✗ mục 6: chưa điền “SR 11-7: ba thành phần của thẩm định mô hình” (đọc ngay-11/ca-that.md)
+✗ mục 6: chưa điền “SR 11-7: chỉ số nào trong `nguong.csv` đóng vai phân tích kết quả, và giới hạn của nó khi nhãn về muộn” (đọc ngay-11/ca-that.md)
+
+Lab 11: 5 lỗi hình thức cần sửa.

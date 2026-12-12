@@ -2,4 +2,4 @@ chi_so,canh_bao,dung,nguoi_dung,hanh_dong_khi_dung
 PSI_DAU_VAO,0.10,0.25,RR_AI,"Tạm dừng phiên bản đang chạy khi PSI vượt 0.25, khôi phục phiên bản ổn định trước đó, chuyển hồ sơ sang duyệt tay và báo CHU_HT để điều tra nguyên nhân thay đổi dữ liệu."
 TY_LE_KHOP,0.60,0.50,RR_AI,"Khi tỷ lệ khớp dưới 0.50, tạm dừng sử dụng đề xuất tự động, chuyển sang người duyệt tay, kiểm tra phiên bản mô hình và nhật ký quyết định, báo CHU_HT."
 DI_GIOI_TINH,0.85,0.80,RR_AI;CHU_HT;UB_AI,"Khi DI dưới 0.80, tạm dừng quyết định tự động, chuyển sang duyệt tay, kiểm tra chênh lệch theo giới và báo Ủy ban Quản trị AI trước khi xem xét cho chạy lại."
-LECH_TY_LE_DUYET,…,…,…,…
+LECH_TY_LE_DUYET,0.08,0.12,CHU_HT,"Khi độ lệch tuyệt đối tỷ lệ đề xuất duyệt so với mốc kiểm định đạt 0.12, CHU_HT tạm dừng sử dụng đề xuất trong 1 giờ, chuyển hồ sơ sang người xét, báo RR_AI và UB_AI; đối chiếu mô hình, ngưỡng và dữ liệu nguồn với cấu hình đã duyệt trước khi cho chạy lại."

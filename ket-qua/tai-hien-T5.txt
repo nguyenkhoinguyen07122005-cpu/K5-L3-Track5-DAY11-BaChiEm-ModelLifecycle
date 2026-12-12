@@ -1,0 +1,3 @@
+Tháng T5: 800 quyết định · phiên bản 2.0 · ngưỡng trong nhật ký 0.50
+Thay đổi được ghi trong tháng: TD-04 (DU_LIEU_NGUON) Quy đổi điểm đề B về thang đề A trước khi đưa vào mô hình; TD-05 (NGHIEP_VU) Hợp tác với Hội Nữ lái xe: nhận hồ sơ ứng viên nữ mới vào nghề
+✓ mọi quyết định tái hiện được và dùng đúng phiên bản, ngưỡng đã duyệt

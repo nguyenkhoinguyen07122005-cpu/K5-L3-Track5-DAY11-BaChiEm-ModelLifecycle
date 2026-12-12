@@ -4,10 +4,15 @@
 
 ## Ba câu
 
-- Tháng 3 và tháng 4 đều có PSI cao. Vì sao nhóm xử lý hai tháng khác nhau: …
-- Tháng 6 không có biểu đồ trôi nào giải thích được tỷ lệ duyệt giảm. Điều gì trong vết kiểm toán đã giải thích, và nếu không có sổ đăng ký thì sao: …
-- Một ngưỡng nhóm đặt ở chu trình 3 mà sau Lab nhóm muốn sửa, và vì sao: …
+- Tháng 3 và tháng 4 đều có PSI cao. Vì sao nhóm xử lý hai tháng khác nhau: T3 có PSI kinh nghiệm 0.17, khớp 0.69, DI 0.99 và lệch duyệt 0.07; chỉ chạm cảnh báo, nên điều tra chiến dịch tuyển người mới trong TD-02 thay vì huấn luyện lại ngay. T4 có PSI điểm bài kiểm tra 1.29 và lệch duyệt 0.32 chạm dừng, tỷ lệ khớp giảm còn 0.57; TD-03 cho thấy bộ đề nguồn thay đổi chưa báo chủ mô hình. Nhóm đề xuất tạm dừng T4, kiểm tra ý nghĩa điểm và quy đổi nguồn trước khi xem xét vận hành lại; các hành động trong nhật ký là quyết định đề xuất cho tình huống, không thay đổi lịch sử dữ liệu giả lập.
+- Tháng 6 không có biểu đồ trôi nào giải thích được tỷ lệ duyệt giảm. Điều gì trong vết kiểm toán đã giải thích, và nếu không có sổ đăng ký thì sao: PSI lớn nhất T5/T6 là 0.18/0.17, nhưng tỷ lệ duyệt giảm từ 0.53 xuống 0.41. Sổ ghi ngưỡng được duyệt 0.50, nhật ký T6 dùng 0.58 và nhật ký thay đổi không có dòng cho phép; tái hiện cho thấy 84 đề xuất bị đổi, gồm 36 nữ và 48 nam. Không có sổ thì thiếu mốc cấu hình đã duyệt để phân biệt việc chạy đúng điểm với việc ra quyết định hợp lệ; không thể chỉ từ mã phiên bản 2.0 kết luận cấu hình vận hành đúng.
+- Một ngưỡng nhóm đặt ở chu trình 3 mà sau Lab nhóm muốn sửa, và vì sao: Nhóm muốn kiểm định đề xuất nâng ngưỡng dừng TY_LE_KHOP từ 0.50 lên 0.60, đồng thời nâng cảnh báo từ 0.60 lên 0.65 để giữ đúng thứ tự; T4 có khớp 0.57 và đảo 0.43 cho thấy chỉ số này hiện mới cảnh báo dù tải xét tay đã tăng. Đây là đề xuất rà soát sau khi xem dữ liệu, chưa áp dụng và không phải đăng ký trước hay ngưỡng tối ưu đã được chứng minh; ba dòng chu trình 3 vẫn giữ nguyên, mức tháng lấy từ ngưỡng hiện hành. Dòng thứ tư được bổ sung theo bước 2 của lab: lệch duyệt tuyệt đối cảnh báo 0.08, dừng 0.12 so với mốc kiểm định 0.55, để phát hiện thay đổi đầu ra kể cả khi PSI không tăng; đây là lựa chọn vận hành của bài mô phỏng, cần hiệu chuẩn trên dữ liệu độc lập trước dùng thật. Nếu được duyệt sửa ngưỡng sau này phải ghi lý do, chạy lại ap_nguong.py và cập nhật nhất quán nhật ký.
 
 ## Nguồn đã kiểm lại
 
-- …
+- `ket-qua/v2-mo-hinh.json`, `ket-qua/v2-du-doan.csv` và `ket-qua/so-mo-hinh.json`: huấn luyện và đăng ký bằng script của repo; mô hình có mã băm đầu `2d8267ed`, lịch sử có lần tự duyệt bị từ chối rồi qua đúng hai cổng trong mô phỏng.
+- `ket-qua/theo-doi.md`, `ket-qua/theo-doi.csv` và `ket-qua/canh-bao.md`: nguồn số của báo cáo và mức tháng; bốn chỉ số được áp từ `ngay-11/nguong.csv`. Script coi chạm ngưỡng là đã kích hoạt (>= cho PSI/lệch duyệt, <= cho tỷ lệ khớp/DI), dù một số mô tả ngưỡng cũ viết “vượt” hoặc “dưới”.
+- `ket-qua/tai-hien-T5.txt`, `ket-qua/tai-hien-T6.txt`, `ket-qua/tai-hien-Q04002.txt`: lưu nguyên đầu ra lệnh tái hiện T5, T6 và quyết định ví dụ; dấu lỗi về ngưỡng ở T6 là bằng chứng điều tra, không phải lỗi môi trường cần xóa.
+- `ket-qua/doi-chieu-T6.md`: phép đếm bổ sung từ nhật ký vận hành và ngưỡng trong sổ, đối chiếu tổng 84 với script; tỷ lệ ảnh hưởng trong nhóm nữ 13.43%, nam 9.02%. Không sửa nhật ký nguồn để tạo kết quả này.
+- `du-lieu/nhat-ky-thay-doi.csv`, `du-lieu/vai-tro.csv`, `du-lieu/tom-tat-vong-doi-mo-hinh.md`, `docs/handouts/26-huong-dan-lab-11.md` và `huong-dan/chung.md`: đối chiếu nguyên nhân, thẩm quyền và quy trình bài lab; không bổ sung khẳng định pháp lý hay số liệu ca thật trong phần Sang.
+- Có dùng Codex để chạy script, đối chiếu số và soạn phần Sang; các ngưỡng bổ sung, SLA và tiêu chí xử lý là đề xuất của bài làm, cần nhóm đọc lại. Mục 6 báo cáo và capstone thuộc Phương, giữ nguyên; không sửa `du-lieu/`, `scripts/`, ba dòng ngưỡng của Nguyên hay kết quả Phần B; không commit/push.

@@ -1,0 +1,5 @@
+Tháng T6: 800 quyết định · phiên bản 2.0 · ngưỡng trong nhật ký 0.58
+Thay đổi được ghi trong tháng: không có
+✗ 800 quyết định: ngưỡng đã dùng 0.58 khác ngưỡng được duyệt 0.50
+→ 84 hồ sơ bị đề xuất khác đi so với ngưỡng được duyệt (36 nữ, 48 nam); trong đó nhân viên vẫn duyệt 44 hồ sơ.
+  ví dụ: Q04002, Q04010, Q04023

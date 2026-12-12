@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ngocsangnguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Lab 11 Phần A bước 1–6: huấn luyện v2, đăng ký phiên bản 2.0 và đưa qua các cổng, giữ lịch sử lần bị từ chối; bổ sung dòng LECH_TY_LE_DUYET, lập nhật ký giám sát sáu tháng, tái hiện T5/T6 và quyết định Q04002; hoàn thiện báo cáo mục 1–5 và ghi chép Lab. Số liệu trong báo cáo được đối chiếu với kết quả lưu tại `ket-qua/`.
+- Điều học được: Cùng phiên bản và cùng trọng số chưa bảo đảm quyết định hợp lệ nếu ngưỡng vận hành khác ngưỡng được duyệt. Cần đối chiếu chỉ số giám sát với sổ đăng ký, nhật ký quyết định và nhật ký thay đổi để tìm nguyên nhân; 84 đề xuất bị đổi không đồng nghĩa 84 quyết định cuối sai, và khi so sánh ảnh hưởng theo giới phải xét cả số lượng lẫn tỷ lệ trong từng nhóm.
 
 ### @daothithuphuong-1801
 

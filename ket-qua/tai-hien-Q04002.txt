@@ -1,0 +1,10 @@
+Quyết định Q04002 · tháng T6 · hồ sơ H01860
+  đầu vào lúc đó: điểm bài kiểm tra 75, vi phạm 0, kinh nghiệm 4, XE_MAY
+  mô hình đề xuất TU_CHOI (điểm 0.5534, ngưỡng 0.58); nhân viên quyết định cuối: DUYET
+  ✓ phiên bản 2.0 đã được duyệt vào vận hành
+  ✓ mô hình đang lưu khớp mã băm đã đăng ký (2d8267ed)
+  ✓ tính lại điểm: 0.5534; nhật ký ghi 0.5534
+  ✗ ngưỡng đã dùng 0.58 khác ngưỡng được duyệt 0.50; nhật ký thay đổi KHÔNG có dòng nào về ngưỡng
+  → với ngưỡng được duyệt 0.50, đề xuất sẽ là DUYET
+
+Có điểm không hợp lệ: xem các dòng ✗.
