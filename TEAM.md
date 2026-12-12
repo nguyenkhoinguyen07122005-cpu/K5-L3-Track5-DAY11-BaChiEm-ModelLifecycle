@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm mạch 4: đối chiếu ba ca thật trong mục 6 của `bao-cao-vong-doi.md` (Knight Capital xếp `THAY_DOI_KHONG_DUYET` và nối với T6, 97 email cảnh báo trước giờ mở cửa theo lệnh SEC; NYDFS phân tích gần 400.000 người nộp đơn ở New York, kết luận không vi phạm; ba thành phần thẩm định của SR 11-7 và giới hạn của tỷ lệ khớp khi nhãn về muộn); lập ma trận kiểm soát tám dòng G1–G5, GS, TD, NG trong `capstone/khung-ai/ma-tran-kiem-soat.csv`, mỗi kiểm soát có chủ là chức danh nghiệp vụ hoặc tuyến 2; viết mục "Vòng đời mô hình" trong Charter với ngưỡng bằng số, người được dừng và hạn 1 giờ.
+- Điều học được: Một cảnh báo chỉ có tác dụng khi gắn với người có quyền và hành động đã thống nhất: Knight Capital nhận 97 email nhưng không ai coi đó là lệnh dừng. Một kết luận "không vi phạm" như ở Apple Card cũng không thay được giám sát công bằng liên tục, và tỷ lệ khớp với quyết định của nhân viên chỉ là nhãn thay thế, nên không thể chờ nhãn thật mới phát hiện sự cố.
